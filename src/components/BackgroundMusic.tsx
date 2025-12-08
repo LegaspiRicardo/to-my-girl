@@ -8,7 +8,7 @@ const BackgroundMusic: React.FC = () => {
     useEffect(() => {
         // Crear el elemento de audio
         audioRef.current = new Audio();
-        audioRef.current.src = '/music/remixhp.mp3'; // Ruta de tu música
+        audioRef.current.src = '/music/Yellow.mp3'; // Ruta de tu música
         audioRef.current.loop = true;
         audioRef.current.volume = 0.3; // Volumen al 30%
 
