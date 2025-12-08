@@ -42,6 +42,28 @@ const Memories: React.FC = () => {
         },
 
         {
+            title: "Sus primeras flores",
+            description: "Mi princesa va a recibir muchas muchas muchas más",
+            date: "27/11/25",
+            image: "/images/flores.jpg"
+        },
+
+        {
+            title: "Halloween prron",
+            description: "Los más tenebrosos y protagonista de la noche",
+            date: "31/10/25",
+            image: "/images/halloween.jpg"
+        },
+
+
+        {
+            title: "Disque la primera vez que dormimos juntos",
+            description: "Aún no se logra xd, pero segun el señorito yaa",
+            date: "6/11/25",
+            image: "/images/pijamada.jpg"
+        },
+
+        {
             title: "Mi cumplee",
             description: "De los mejores dias del año a su lado ;)",
             date: "8/09/25",
